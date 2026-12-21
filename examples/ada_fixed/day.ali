@@ -1,0 +1,33 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U day%b			day.adb			c915d6e3 NE OO SU IL
+
+D day.adb		20260905130452 c915d6e3 day%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [day standard 7 11 none]
+X 1 day.adb
+7U11*day 7b11 48l5 48t8
+11V13*assume{boolean} 11>21 12b<c,assume>22 20s14 21s14 22s14
+11b21 B{boolean}
+13V13*assert{boolean} 13>21 14b<c,assert>22 47s14
+13b21 B{boolean}
+15b4 Ignore{boolean} 20m4 21m4 22m4 47m4
+17i4 mm{short_integer} 21r22 23r9 25r20 28r21
+17i7 dd{short_integer} 20r22 34r32
+17i10 yy{short_integer} 22r22 26r19 29r19
+17i13 month{short_integer} 25m11 28m11 34r15
+17i19 year{short_integer} 26m11 29m11 31r12 33r14
+18i4 cent{short_integer} 31m4 34r59 35r17
+18i9 offset{short_integer} 33m4 34r37 34r46
+18i16 n{short_integer} 34m4 35m4 35r9 36m4 36r9 36r18 37r9 47r22
+

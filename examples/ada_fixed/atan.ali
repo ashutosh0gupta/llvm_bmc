@@ -1,0 +1,74 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U atan%b		atan.adb		72060ed7 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+Z ada.numerics.aux_float%s  a-nuaufl.ads	a-nuaufl.ali
+Z ada.numerics.aux_generic_float%s
+Z ada.numerics.aux_long_float%s  a-nalofl.ads	a-nalofl.ali
+Z ada.numerics.aux_long_long_float%s  a-nallfl.ads  a-nallfl.ali
+Z ada.numerics.aux_short_float%s  a-nashfl.ads	a-nashfl.ali
+W ada.numerics.generic_elementary_functions%s
+Z system%s		system.ads		system.ali
+Z system.exn_flt%s	s-exnflt.ads		s-exnflt.ali
+Z system.fat_flt%s	s-fatflt.ads		s-fatflt.ali
+
+D ada.ads		20260711010238 76789da1 ada%s
+D a-except.ads		20260711010238 8699d7ff ada.exceptions%s
+D a-numeri.ads		20260711010238 84bea7a3 ada.numerics%s
+D a-nuaufl.ads		20260711010238 d3e63031 ada.numerics.aux_float%s
+D a-nagefl.ads		20260711010238 53f456a7 ada.numerics.aux_generic_float%s
+D a-naliop.ads		20260711010238 6b421e5f ada.numerics.aux_linker_options%s
+D a-nalofl.ads		20260711010238 d6c95180 ada.numerics.aux_long_float%s
+D a-nallfl.ads		20260711010238 6ccf65a3 ada.numerics.aux_long_long_float%s
+D a-nashfl.ads		20260711010238 b54ed4fb ada.numerics.aux_short_float%s
+D a-ngelfu.ads		20260711010238 324808ac ada.numerics.generic_elementary_functions%s
+D a-ngelfu.adb		20260711010238 9e32f62a ada.numerics.generic_elementary_functions%b
+D a-unccon.ads		20260711010238 0e9b276f ada.unchecked_conversion%s
+D atan.adb		20260905131241 404e067b atan%b
+D system.ads		20260711010238 e2b7c99d system%s
+D s-exctab.ads		20260711010238 91bef6ef system.exception_table%s
+D s-exnflt.ads		20260711010238 84371ff2 system.exn_flt%s
+D s-exponr.ads		20260711010238 2127300b system.exponr%s
+D s-fatflt.ads		20260711010238 11beb392 system.fat_flt%s
+D s-fatgen.ads		20260711010238 d28c6cfe system.fat_gen%s
+D s-parame.ads		20260711012233 a1aeab5c system.parameters%s
+D s-stalib.ads		20260711010238 1c9580f6 system.standard_library%s
+D s-traent.ads		20260711010238 c81cbf8c system.traceback_entries%s
+G a e
+G c Z b b [atan standard 9 11 none]
+X 1 ada.ads
+18K9*Ada 22e8 13|7r6 17r28
+X 3 a-numeri.ads
+20K13*Numerics 36e17 13|7r10 17r32
+X 10 a-ngelfu.ads
+39k22*Generic_Elementary_Functions 236e46 13|7w19 17r41
+165V13 Arctan<float> 13|25s21[17]
+X 13 atan.adb
+9U11*Atan 9b11 31l5 31t9
+12V13*assert{boolean} 12>21 13b<c,assert>22 27s17 28s17
+12b21 B{boolean}
+14b4 Ignore{boolean} 27m7 28m7
+16F9 FLOAT32<float> 17r71 19r16
+17K12 F32_Math[10|39] 25r12
+19f4 A{16F9} 22m4 25r29 29m7 29r12
+19f7 B{16F9} 25m7 27r25 28r25
+19f10 INC{16F9} 23m4 29r16
+24i8 I{short_integer}
+

@@ -1,0 +1,22 @@
+V "GNAT Lib v16"
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+
+U packtst%b		packtst.adb		80046031 NE OO PK IL
+
+U packtst%s		packtst.ads		0c5cc7e2 EE NE OO PK IL
+
+D packtst.ads		20260905130618 0c5cc7e2 packtst%s
+D packtst.adb		20260905130452 8c58a7d3 packtst%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z s b [temp packtst 2 11 none]
+X 1 packtst.ads
+1K9*packtst 3e4 2|1b14 6t4
+2U11*temp 2|2b11 5t4
+

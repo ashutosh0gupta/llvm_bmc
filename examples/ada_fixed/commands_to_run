@@ -1,0 +1,8 @@
+./llvmbmc -f _ada_day      -u 20 -o /tmp/ examples/ada_fixed/day.adb
+./llvmbmc -f _ada_easter   -u 20 -o /tmp/ examples/ada_fixed/easter.adb
+./llvmbmc -f packtst__temp -u 20 -o /tmp/ examples/ada_fixed/packtst.adb
+./llvmbmc -f _ada_ackerman -u 20 -o /tmp/ examples/ada_fixed/ackerman.adb
+./llvmbmc -f _ada_gcd      -u 20 -o /tmp/ examples/ada_fixed/gcd.adb
+./llvmbmc -f _ada_hanoi    -u 20 -o /tmp/ examples/ada_fixed/hanoi.adb
+./llvmbmc -f _ada_queens   -u 20 -o /tmp/ examples/ada_fixed/queens.adb
+./llvmbmc -f _ada_atan     -u 20 -o /tmp/ examples/ada_fixed/atan.adb

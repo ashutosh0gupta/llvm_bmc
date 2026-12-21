@@ -1,0 +1,27 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_RECURSION
+
+U ackerman%b		ackerman.adb		23a1d39e NE OO SU IU
+
+D ackerman.adb		20260905130452 23a1d39e ackerman%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [ackerman standard 2 11 none]
+X 1 ackerman.adb
+2U11*ACKERMAN 2b11 24l5 24t13
+5N4 AP1 21r12
+6N4 AP2 21r16
+7i4 X{short_integer} 21m4
+8V13 AF{short_integer} 8b13 8>16 8>20 14s20 16s20 16s29 19l8 19t10 21s9
+8i16 FP1{short_integer} 11r10 14r23 16r23 16r32
+8i20 FP2{short_integer} 12r20 13r13 16r36
+9i7 RETVAL{short_integer} 12m10 14m10 16m10 18r14
+

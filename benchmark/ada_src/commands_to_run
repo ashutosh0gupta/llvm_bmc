@@ -1,0 +1,22 @@
+
+
+# simple sin / cos
+./llvmbmc -f _ada_sin1     -b -n -l --memory-granularity 8 benchmark/ada_src/sin1.adb
+./llvmbmc -f _ada_sin1_neg -b -n -l --memory-granularity 8 benchmark/ada_src/sin1_neg.adb
+./llvmbmc -f _ada_sin2     -b -n -l --memory-granularity 8 benchmark/ada_src/sin2.adb
+./llvmbmc -f _ada_sin2_neg -b -n -l --memory-granularity 8 benchmark/ada_src/sin2_neg.adb
+./llvmbmc -f _ada_sin3     -b -n -l --memory-granularity 8 -u 2 benchmark/ada_src/sin3.adb
+
+# float operations 
+./llvmbmc -f _ada_fp1      -b -n -l --memory-granularity 8 benchmark/ada_src/fp1.adb
+./llvmbmc -f _ada_fp1_neg  -b -n -l --memory-granularity 8 benchmark/ada_src/fp1_neg.adb
+./llvmbmc -f _ada_fp2      -b -n -l --memory-granularity 8 benchmark/ada_src/fp2.adb
+./llvmbmc -f _ada_fp3      -b -n -l --memory-granularity 8 --solver-timeout 60 benchmark/ada_src/fp3.adb
+./llvmbmc -f _ada_fp4      -b -n -l --memory-granularity 8 benchmark/ada_src/fp4.adb
+
+# big cases, run these on the server
+# --solver-timeout is the seconds each check gets, so the longest they can take
+# is about 45 min for big1, 20 min for big2 and 25 min for big3
+time ./llvmbmc -f big1_lookup__run -b -n -l --memory-granularity 8 -u 3 --solver-timeout 10 benchmark/ada_src/big1_lookup.adb
+time ./llvmbmc -f big2_major__run  -b -n -l --memory-granularity 8 -u 5 --solver-timeout 60 benchmark/ada_src/big2_major.adb
+time ./llvmbmc -f big3_rates__run  -b -n -l --memory-granularity 8 -u 3 --solver-timeout 10 benchmark/ada_src/big3_rates.adb

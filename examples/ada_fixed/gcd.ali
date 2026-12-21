@@ -1,0 +1,28 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_RECURSION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gcd%b			gcd.adb			ff18fcb4 NE OO SU
+
+D gcd.adb		20260905131241 ff18fcb4 gcd%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [gcd standard 5 11 none]
+X 1 gcd.adb
+5U11*Gcd 5b11 26l5 26t8
+8V13*assert{boolean} 8>21 9b<c,assert>22 22s14 23s14 24s14 25s14
+8b21 B{boolean}
+10b4 Ignore{boolean} 22m4 23m4 24m4 25m4
+12V13 Gcd1{short_integer} 12b13 12>19 12>22 17s18 19l8 19t12 22s22 23s22
+. 24s22 25s22
+12i19 M{short_integer} 15r18 17r27
+12i22 N{short_integer} 14r10 17r24 17r33
+

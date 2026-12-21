@@ -1,0 +1,30 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_RECURSION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U hanoi%b		hanoi.adb		1dc3f25c NE OO SU
+
+D hanoi.adb		20260905131241 1dc3f25c hanoi%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [hanoi standard 6 11 none]
+X 1 hanoi.adb
+6U11*Hanoi 6b11 24l5 24t10
+9V13*assert{boolean} 9>21 10b<c,assert>22 23s14
+9b21 B{boolean}
+11b4 Ignore{boolean} 23m4
+13V13 Hano{short_integer} 13b13 13>19 13>22 13>25 13>28 16s17 16s45 20l8
+. 20t12 23s22
+13i19 N{short_integer} 15r10 16r23 16r51
+13i22 A{short_integer} 16r30 16r64
+13i25 B{short_integer} 16r36 16r61
+13i28 C{short_integer} 16r33 16r58
+

@@ -1,0 +1,43 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_RECURSION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U queens%b		queens.adb		4dd9e973 NE OO SU
+Z system%s		system.ads		system.ali
+
+D queens.adb		20260905131241 4dd9e973 queens%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [queens standard 6 11 none]
+X 1 queens.adb
+6U11*Queens 6b11 69l5 69t11
+9V13*assert{boolean} 9>21 10b<c,assert>22 68s14
+9b21 B{boolean}
+11b4 Ignore{boolean} 68m4
+13A9 ARR1(short_integer)<short_integer> 18r11
+14A9 ARR2(boolean)<short_integer> 19r11
+15A9 ARR3(boolean)<short_integer> 20r11
+16A9 ARR4(boolean)<short_integer> 21r11
+18a4 X{13A9} 32m13
+19a4 COL{14A9} 31r13 33m13 45m13 56m7
+20a4 UP{15A9} 31r25 34m13 44m13 62m7
+21a4 DOWN{16A9} 31r40 35m13 43m13 63m7
+23i4 N{short_integer} 31r29 31r46 32r16 34r17 35r19 36m13 36r18 37r17 42m13
+. 42r18 43r19 44r17 53m4
+23i7 K{short_integer} 54m4 56r12 57m7 57r12 58r17 60m4 62r11 63r13 64m7 64r12
+. 65r17
+24i4 COUNT{short_integer} 38m16 38r25 68r22
+26U14 GENERATE 26b14 40s16 50l8 50t16 67s4
+27i7 H{short_integer} 29m7 31r18 31r33 31r50 32r22 33r18 34r21 35r23 43r23
+. 44r21 45r18 47m10 47r15 48r20
+

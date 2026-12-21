@@ -1,0 +1,33 @@
+V "GNAT Lib v16"
+M P W=b
+A -S
+A -S
+A -gnatp
+A -emit-llvm
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U easter%b		easter.adb		8f08f1f8 NE OO SU IL
+
+D easter.adb		20260905130452 8f08f1f8 easter%b
+D system.ads		20260711010238 e2b7c99d system%s
+G a e
+G c Z b b [easter standard 8 11 none]
+X 1 easter.adb
+8U11*easter 8b11 50l5 50t11
+12V13*assume{boolean} 12>21 13b<c,assume>22 21s14 22s14 23s14
+12b21 B{boolean}
+14V13*assert{boolean} 14>21 15b<c,assert>22 49s14
+14b21 B{boolean}
+16b4 Ignore{boolean} 21m4 22m4 23m4 49m4
+18i4 mm{short_integer} 22r22 24r9 26r20 29r21
+18i7 dd{short_integer} 21r22 36r32
+18i10 yy{short_integer} 23r22 27r19 30r19
+18i13 month{short_integer} 26m11 29m11 36r15
+18i19 year{short_integer} 27m11 30m11 32r12 34r14
+19i4 cent{short_integer} 32m4 36r59 37r17
+19i9 offset{short_integer} 34m4 36r37 36r46
+19i16 n{short_integer} 36m4 37m4 37r9 38m4 38r9 38r18 39r9 49r22
+
