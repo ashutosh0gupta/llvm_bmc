@@ -1,0 +1,12 @@
+FILE          EXPECTED    RESULT          TIME  
+sin1          SUCCESSFUL  SUCCESSFUL        1s  ok
+sin1_neg      FAILED      FAILED            1s  ok
+sin2          SUCCESSFUL  SUCCESSFUL       12s  ok
+sin2_neg      FAILED      FAILED            5s  ok
+sin3          SUCCESSFUL  SUCCESSFUL        5s  ok
+fp1           SUCCESSFUL  SUCCESSFUL       16s  ok
+fp1_neg       FAILED      FAILED           10s  ok
+fp2           SUCCESSFUL  SUCCESSFUL        9s  ok
+fp3           SUCCESSFUL  INCONCLUSIVE    127s  3 of 5 specifications hold
+fp4           SUCCESSFUL  SUCCESSFUL       46s  ok
+big1_lookup   SUCCESSFUL  INCONCLUSIVE   2234s  88 of 255 specifications hold

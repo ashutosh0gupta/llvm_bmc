@@ -1,0 +1,15 @@
+./llvmbmc -f _ada_fp3      -b -n -l --memory-granularity 8 --solver-timeout 60 benchmark/ada_src/fp3.adb
+# llvm_bmc bmc Warning - Treating global variables as array
+
+
+checking 5 specifications
+
+no answer for the specification at unknown file (timeout)
+
+no answer for the specification at unknown file (timeout)
+
+3 of 5 specifications hold and 2 got no answer
+
+
+LLVM_BMC_VERIFICATION_INCONCLUSIVE
+

@@ -1,0 +1,42 @@
+# Cases run_server.sh runs, each from the .adb and through ada_prep.
+# expected is - where no answer is known in advance; there the two ways only
+# have to agree.
+#
+# name           source                                                       entry                              -u expected
+#
+# the ISRO entry points, as they are
+guid_minor       examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/main.adb         main__guid_minor            27 -
+guid_major       examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/main.adb         main__guid_major            27 -
+lookup           examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/lookup.adb       lookup__output_lookup        3 -
+stage2           examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/major_cycle.adb  major_cycle__stage2_major   27 -
+stage3           examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/major_cycle.adb  major_cycle__stage3_major   27 -
+ls_init          examples/ada_isro/ForTesting-AG/ForTesting-AG/RateTest/ls_rates.adb      ls_rates__initialise_ls      3 -
+ls_main          examples/ada_isro/ForTesting-AG/ForTesting-AG/RateTest/ls_rates.adb      ls_rates__ls_rates_main      3 -
+nav3             examples/ada_isro/ForTesting-AG/ForTesting-AG/nav3/nav3.adb              nav3__nav3_driver            3 -
+sunmag_minor     examples/ada_isro/ForTesting-AG/ForTesting-AG/Sun-Mag/sunmag.adb         sunmag__rmnrnav_driver       3 -
+sunmag_major     examples/ada_isro/ForTesting-AG/ForTesting-AG/Sun-Mag/sunmag.adb         sunmag__rmjrnav_driver       3 -
+seq1             examples/ada_isro/ForTesting-AG/ForTesting-AG/Seq1/seq1.adb              seq1__seq1_driver            3 -
+fp1              examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp1/test_fp1.adb      test_fp1__fp1_driver         3 -
+fp2              examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp2/test_fp2.adb      test_fp2__fp2_driver         3 -
+#
+# assertions on copies of the ISRO units, from any starting state the
+# assumes allow; expected answers checked natively with gnat
+check_row        benchmark/isro_checks/Guid-test/lookup.adb    lookup__check_row                  3 SUCCESSFUL
+check_unit       benchmark/isro_checks/Guid-test/lookup.adb    lookup__check_unit                 3 SUCCESSFUL
+check_last_row   benchmark/isro_checks/Guid-test/lookup.adb    lookup__check_last_row             3 FAILED
+check_normalise  benchmark/isro_checks/Guid-test/math.adb      math__check_normalise              3 SUCCESSFUL
+check_dircosine  benchmark/isro_checks/Guid-test/math.adb      math__check_dircosine              3 FAILED
+check_rate_bound benchmark/isro_checks/RateTest/ls_rates.adb   ls_rates__check_rate_bound         3 SUCCESSFUL
+check_rate_below benchmark/isro_checks/RateTest/ls_rates.adb   ls_rates__check_rate_below_clamp   3 FAILED
+check_consistent benchmark/isro_checks/Seq1/seq1.adb           seq1__check_consistent             3 FAILED
+check_pillbox    benchmark/isro_checks/Seq1/seq1.adb           seq1__check_pillbox                3 SUCCESSFUL
+#
+# smaller copies of the lookup and its callers
+big1             benchmark/ada_src/big1_lookup.adb             big1_lookup__run                   3 SUCCESSFUL
+big2             benchmark/ada_src/big2_major.adb              big2_major__run                    5 SUCCESSFUL
+big3             benchmark/ada_src/big3_rates.adb              big3_rates__run                    3 SUCCESSFUL
+call1            benchmark/ada_src/call1_liftoff.adb           call1_liftoff__run                 3 SUCCESSFUL
+call2            benchmark/ada_src/call2_known.adb             call2_known__run                   3 SUCCESSFUL
+call3            benchmark/ada_src/call3_climb.adb             call3_climb__run                   3 SUCCESSFUL
+call4            benchmark/ada_src/call4_midflight.adb         call4_midflight__run               3 SUCCESSFUL
+call4_neg        benchmark/ada_src/call4_midflight_neg.adb     call4_midflight_neg__run           3 FAILED

@@ -1,0 +1,9 @@
+./llvmbmc -f _ada_fp1      -b -n -l --memory-granularity 8 benchmark/ada_src/fp1.adb
+# llvm_bmc bmc Warning - Treating global variables as array
+
+
+checking 2 specifications
+
+
+LLVM_BMC_VERIFICATION_SUCCESSFUL
+

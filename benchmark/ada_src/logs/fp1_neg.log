@@ -1,0 +1,12 @@
+./llvmbmc -f _ada_fp1_neg  -b -n -l --memory-granularity 8 benchmark/ada_src/fp1_neg.adb
+# llvm_bmc bmc Warning - Treating global variables as array
+
+
+checking 1 specifications
+
+Specification that failed the check : 
+(not b_7_path) % [assert at unknown file]
+
+
+LLVM_BMC_VERIFICATION_FAILED
+

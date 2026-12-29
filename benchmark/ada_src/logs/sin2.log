@@ -1,0 +1,13 @@
+./llvmbmc -f _ada_sin2     -b -n -l --memory-granularity 8 benchmark/ada_src/sin2.adb
+# llvm_bmc ADA_PARSING Warning - taking ada.numerics.aux_short_float%s from /home/dohil/iitb/mtp/part1/gnat-llvm/llvm-interface/lib/gnat-llvm/x86_64-pc-linux-gnu/rts-native/adainclude/a-nashfl.ads for its bodies
+
+# llvm_bmc bmc Warning - Treating global variables as array
+
+# llvm_bmc bmc Warning - sinf is over-approximated at line 0, a FAILED result may be spurious
+
+
+checking 4 specifications
+
+
+LLVM_BMC_VERIFICATION_SUCCESSFUL
+
