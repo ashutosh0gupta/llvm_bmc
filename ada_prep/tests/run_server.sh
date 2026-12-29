@@ -43,8 +43,11 @@ make -s -C ada_prep || exit 1
 mkdir -p "$OUT"
 
 # a memory cap that works where the run is: a systemd scope if the session
-# has one, else ASan's own limit for an ASan build, else ulimit
-if systemd-run --user --scope -q true 2>/dev/null; then
+# has one and outlives a logout (linger, else the user's systemd stops at
+# logout and takes the scopes with it), else ASan's own limit for an ASan
+# build, else ulimit
+if loginctl show-user "$USER" -p Linger 2>/dev/null | grep -q '=yes' &&
+   systemd-run --user --scope -q true 2>/dev/null; then
   CAP=scope
 elif ldd ./llvmbmc | grep -q asan; then
   CAP=asan
