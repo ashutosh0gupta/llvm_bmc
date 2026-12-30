@@ -1,0 +1,60 @@
+guid_minor prep: SUCCESSFUL in 7s, exit 0 
+guid_minor adb: SUCCESSFUL in 67s, exit 0 
+guid_major prep: SUCCESSFUL in 6s, exit 0 
+guid_major adb: SUCCESSFUL in 18s, exit 0 
+lookup prep: FAILED in 6s, exit 0 
+lookup adb: none(time) in 1800s, exit 124 
+stage2 prep: INCONCLUSIVE in 739s, exit 0 2 of 8 specifications hold and 6 got no answer
+stage2 adb: none(time) in 1801s, exit 124 
+stage3 prep: INCONCLUSIVE in 865s, exit 0 2 of 9 specifications hold and 7 got no answer
+stage3 adb: none(time) in 1801s, exit 124 
+ls_init prep: SUCCESSFUL in 5s, exit 0 
+ls_init adb: SUCCESSFUL in 6s, exit 0 
+ls_main prep: SUCCESSFUL in 5s, exit 0 
+ls_main adb: none(time) in 1800s, exit 124 
+nav3 prep: SUCCESSFUL in 3s, exit 0 
+nav3 adb: SUCCESSFUL in 3s, exit 0 
+sunmag_minor prep: SUCCESSFUL in 5s, exit 0 
+sunmag_minor adb: SUCCESSFUL in 6s, exit 0 
+sunmag_major prep: SUCCESSFUL in 5s, exit 0 
+sunmag_major adb: SUCCESSFUL in 7s, exit 0 
+seq1 prep: SUCCESSFUL in 5s, exit 0 
+seq1 adb: SUCCESSFUL in 5s, exit 0 
+fp1 prep: SUCCESSFUL in 0s, exit 0 
+fp1 adb: SUCCESSFUL in 0s, exit 0 
+fp2 prep: SUCCESSFUL in 2s, exit 0 
+fp2 adb: SUCCESSFUL in 4s, exit 0 
+check_row prep: SUCCESSFUL in 7s, exit 0 
+check_row adb: none(time) in 1800s, exit 124 
+check_unit prep: INCONCLUSIVE in 129s, exit 0 0 of 1 specifications hold and 1 got no answer
+check_unit adb: none(time) in 1800s, exit 124 
+check_last_row prep: FAILED in 6s, exit 0 
+check_last_row adb: FAILED in 11s, exit 0 
+check_normalise prep: INCONCLUSIVE in 158s, exit 0 1 of 2 specifications hold and 1 got no answer
+check_normalise adb: INCONCLUSIVE in 302s, exit 0 4 of 5 specifications hold and 1 got no answer
+check_dircosine prep: INCONCLUSIVE in 147s, exit 0 1 of 2 specifications hold and 1 got no answer
+check_dircosine adb: INCONCLUSIVE in 248s, exit 0 4 of 5 specifications hold and 1 got no answer
+check_rate_bound prep: SUCCESSFUL in 5s, exit 0 
+check_rate_bound adb: none(time) in 1800s, exit 124 
+check_rate_below prep: INCONCLUSIVE in 367s, exit 0 0 of 3 specifications hold and 3 got no answer
+check_rate_below adb: none(time) in 1800s, exit 124 
+check_consistent prep: FAILED in 5s, exit 0 
+check_consistent adb: FAILED in 5s, exit 0 
+check_pillbox prep: SUCCESSFUL in 5s, exit 0 
+check_pillbox adb: SUCCESSFUL in 6s, exit 0 
+big1 prep: SUCCESSFUL in 2s, exit 0 
+big1 adb: none(time) in 1800s, exit 124 
+big2 prep: SUCCESSFUL in 1s, exit 0 
+big2 adb: INCONCLUSIVE in 1394s, exit 0 6 of 17 specifications hold and 11 got no answer
+big3 prep: SUCCESSFUL in 15s, exit 0 
+big3 adb: none(time) in 1800s, exit 124 
+call1 prep: SUCCESSFUL in 1s, exit 0 
+call1 adb: none(time) in 1801s, exit 124 
+call2 prep: SUCCESSFUL in 1s, exit 0 
+call2 adb: none(time) in 1801s, exit 124 
+call3 prep: SUCCESSFUL in 2s, exit 0 
+call3 adb: none(time) in 1800s, exit 124 
+call4 prep: SUCCESSFUL in 2s, exit 0 
+call4 adb: none(time) in 1800s, exit 124 
+call4_neg prep: FAILED in 2s, exit 0 
+call4_neg adb: none(time) in 1800s, exit 124 
