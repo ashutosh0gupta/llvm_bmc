@@ -19,6 +19,19 @@ seq1             examples/ada_isro/ForTesting-AG/ForTesting-AG/Seq1/seq1.adb    
 fp1              examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp1/test_fp1.adb      test_fp1__fp1_driver         3 -
 fp2              examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp2/test_fp2.adb      test_fp2__fp2_driver         3 -
 #
+# the rest of scripts/run_ada.sh's units, at its -u 5
+compangler       examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/algorithm.adb    algorithm__compangler       5 -
+bit_and_guid     examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/library.adb      library__bit_and            5 -
+stageflags       examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/main.adb         main__stageflags            5 -
+dotproduct       examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/math.adb         math__dotproduct            5 -
+stage1           examples/ada_isro/ForTesting-AG/ForTesting-AG/Guid-test/minor_cycle.adb  minor_cycle__stage1_minor   5 -
+sqrt_nav3        examples/ada_isro/ForTesting-AG/ForTesting-AG/nav3/library.adb           library__sqrt_sf            5 -
+bit_and_rate     examples/ada_isro/ForTesting-AG/ForTesting-AG/RateTest/library.adb       library__bit_and            5 -
+bit_and_seq1     examples/ada_isro/ForTesting-AG/ForTesting-AG/Seq1/library.adb           library__bit_and            5 -
+bit_and_sunmag   examples/ada_isro/ForTesting-AG/ForTesting-AG/Sun-Mag/library.adb        library__bit_and            5 -
+sqrt_fp1         examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp1/library.adb       library__sqrt_sf            5 -
+sqrt_fp2         examples/ada_isro/ForTesting-AG/ForTesting-AG/test-fp2/library.adb       library__sqrt_sf            5 -
+#
 # assertions on copies of the ISRO units, from any starting state the
 # assumes allow; expected answers checked natively with gnat
 check_row        benchmark/isro_checks/Guid-test/lookup.adb    lookup__check_row                  3 SUCCESSFUL

@@ -16,6 +16,7 @@
 #            free when the script starts
 #   OUT      where the logs go, default ada_prep/tests/server_logs
 #   EXTRA    more llvmbmc flags, e.g. EXTRA=-l
+#   WAYS     which ways to run, default "prep adb"; WAYS=prep skips the .adb
 #
 # OUT/summary.txt gets a line for each run as it ends, OUT/table.txt the two
 # ways side by side once all are done.
@@ -36,6 +37,10 @@ if [ -n "$SEQ" ]; then
 fi
 JOBS=${JOBS:-4} TIMEOUT=${TIMEOUT:-1800} SOLVER=${SOLVER:-120} MEM_GB=${MEM_GB:-4}
 OUT=${OUT:-ada_prep/tests/server_logs}
+WAYS=${WAYS:-prep adb}
+for w in $WAYS; do
+  case $w in prep|adb) ;; *) echo "WAYS takes prep and adb, not $w"; exit 1 ;; esac
+done
 CASES=ada_prep/tests/server_cases.txt
 
 [ -x ./llvmbmc ] || { echo "no llvmbmc here, build it first"; exit 1; }
@@ -54,7 +59,7 @@ elif ldd ./llvmbmc | grep -q asan; then
 else
   CAP=ulimit
 fi
-echo "memory cap: $MEM_GB GB through $CAP; $JOBS at a time, $TIMEOUT s a run, $SOLVER s a check"
+echo "memory cap: $MEM_GB GB through $CAP; $JOBS at a time, $TIMEOUT s a run, $SOLVER s a check; ways: $WAYS"
 
 capped() {
   case $CAP in
@@ -97,8 +102,7 @@ export OUT SOLVER TIMEOUT MEM_GB CAP EXTRA
 : > "$OUT/summary.txt"
 grep -vE '^\s*(#|$)' "$CASES" | while read -r n src f u e; do
   [ $# -gt 0 ] && ! printf '%s\n' "$@" | grep -qx "$n" && continue
-  echo "$n $src $f $u $e prep"
-  echo "$n $src $f $u $e adb"
+  for w in $WAYS; do echo "$n $src $f $u $e $w"; done
 done | xargs -P "$JOBS" -L 1 bash -c 'one "$@"' _
 
 res() {     # file: "answer seconds", or - when the run never happened
