@@ -4,6 +4,7 @@
 
 #include "llvm/IR/LLVMContext.h"
 #include "llvm/IR/Module.h"
+#include "llvm/IR/IRBuilder.h"
 #include "llvm/IR/Instructions.h"
 #include "llvm/IR/Verifier.h"
 #include "llvm/IRReader/IRReader.h"
@@ -173,6 +174,26 @@ static bool is_modelled_call(llvm::StringRef n) {
     if (b == m)
       return true;
   return false;
+}
+
+// llvmbmc takes a float parameter of an Ada entry to be finite, a value of
+// its subtype, but only when it reads the .adb. The .ll written here has to
+// say so itself or the two would check different programs.
+static void assume_finite_float_params(llvm::Function &f) {
+  llvm::IRBuilder<> b(&*f.getEntryBlock().getFirstInsertionPt());
+  auto *m = f.getParent();
+  for (auto &a : f.args()) {
+    auto *ty = a.getType();
+    if (!ty->isFloatingPointTy())
+      continue;
+    auto big = llvm::APFloat::getLargest(ty->getFltSemantics());
+    auto *lo = llvm::ConstantFP::get(ty, -big);
+    auto *hi = llvm::ConstantFP::get(ty, big);
+    auto *ok = b.CreateAnd(b.CreateFCmpOGE(&a, lo), b.CreateFCmpOLE(&a, hi));
+    auto assume = m->getOrInsertFunction("__VERIFIER_assume", b.getVoidTy(),
+                                         b.getInt32Ty());
+    b.CreateCall(assume, {b.CreateZExt(ok, b.getInt32Ty())});
+  }
 }
 
 static bool is_elab(llvm::StringRef name) {
@@ -368,8 +389,10 @@ int main(int argc, char **argv) {
 
   llvm::LLVMContext ctx;
   auto module = link_program(o, ctx);
-  if (module->getFunction(o.entry) == nullptr)
+  auto *entry = module->getFunction(o.entry);
+  if (entry == nullptr)
     fail("no function " + o.entry + " in the program");
+  assume_finite_float_params(*entry);
 
   for (auto &p : o.passes)
     run_pass(p, *module, o.entry);
